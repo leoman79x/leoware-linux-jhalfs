@@ -1,0 +1,3 @@
+[submodule "jhalfs"]
+	path = jhalfs
+	url = git://git.linuxfromscratch.org/jhalfs.git
